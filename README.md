@@ -10,21 +10,32 @@ Players must hit the notes with perfect timing to conduct Miku's powerful concer
 
 ## 🕹️ How to Play / Controls
 
-The core gameplay involves a rhythm challenge where you must press the corresponding arrow keys as the notes scroll across the screen. Just press the Up, Down, Left, or Right Arrow Keys.
+The core gameplay involves a rhythm challenge where you must press the corresponding arrow keys as the notes scroll across the screen.
 
-## 🛠️ Accessing the Code
+| Action | Control |
+| :--- | :--- |
+| **Hit Note** | Up, Down, Left, or Right Arrow Keys |
+| **Start/Restart** | Click the Green Flag |
 
-The main file in this repository is the raw Scratch project file: **`Save the World with Hatsune Miku!.sb3`**.
+## 🛠️ Accessing the Code (Download Required)
 
-To view, modify, or run the project:
+The project file (`Save the World with Hatsune Miku!.sb3`) is too large for a direct GitHub upload. The file is hosted securely on Dropbox for easy download.
 
-1.  **Download** the `.sb3` file from this repository.
+### 📥 Project Download Link:
+
+* **[Click to Download Save the World with Hatsune Miku!.sb3](https://www.dropbox.com/scl/fi/t0hmhkw0h0rpwrngll5xj/Save-the-World-with-Hatsune-Miku-1.sb3?rlkey=oechg28i3nz63zsoqyzvjm4rf&st=m3vsv475&dl=0)**
+
+---
+
+To run or modify the project:
+
+1.  **Download** the `.sb3` file using the link above.
 2.  Go to the official [Scratch Online Editor](https://scratch.mit.edu/editor/).
 3.  Click **File** in the top menu bar, then choose **Load from your computer** and select the downloaded `.sb3` file.
 
 **OR:**
 
-Simply visit the project link above while signed into your Scratch account and click the **"Remix"** button to start your own version!
+Simply visit the original project link above while signed into your Scratch account and click the **"Remix"** button to start your own version!
 
 ---
 
